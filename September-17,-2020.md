@@ -15,7 +15,7 @@ a while, this took me half a day. Just for fun, I am going to add
 the final script [`zipchk.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipchk.sh) and [`zipnow.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipnow.sh) to the repo. Linux
 [`make`](https://www.gnu.org/software/make/) would be another (probably better, because of dependency
 management) way of automating my administrative tasks, or perhaps
-[Python](https://automatetheboringstuff.com/) (?).
+[Python](https://automatetheboringstuff.com/) (?). I need to figure out how to push my local to this remote repository (working with GitHub is also new to me!).
 
 In addition, I plan to record video lectures. I could do this as
 screencasts, but I've kind of fallen in love with [**Prezi** videos,](https://prezi.com/video/) and
