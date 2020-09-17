@@ -1,14 +1,4 @@
-
-# Table of Contents
-
-1.  [September 17, 2020](#org385a75d)
-
-
-<a id="org385a75d"></a>
-
-# September 17, 2020
-
-**It could work faster&#x2026;(except I couldn't)**
+## It could work faster&#x2026;(except I couldn't)
 
 I'm in the middle of writing the 3rd lecture on numerical computations
 in R - 20 lectures for [16 sessions](https://github.com/birkenkrahe/ds101/blob/master/description.pdf) are planned. Very basic still, but
