@@ -7,7 +7,7 @@ basic still, but writing it all down still takes a lot of time:
 currently clocking at 1d 9hrs 14 minutes. One reason is that I am
 creating an editor [**Org-mode**](https://orgmode.org/) document, which contains code
 chunks, references, slide material, images etc. The Org-mode
-source file unpacks into HTML and PDF and presentation slides. The text for this wiki was also written in Org-mode and then exported as markdown. In this way, I keep everything in one place and can use Emacs Org-mode task and time management tools at the same time.
+source file unpacks into HTML and PDF and presentation slides. The text for this wiki was also written in Org-mode and then (auto-) exported to this repo as markdown. In this way, I keep everything in one place and can use Emacs Org-mode task and time management tools at the same time.
 
 Since I frequently change the source files, I created a couple of
 [`bash`](https://www.gnu.org/software/bash/) scripts to ease my workflow. Since I haven't used bash in
