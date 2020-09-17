@@ -1,5 +1,5 @@
 # It could work faster...(except I couldn't)
-## September 17, 2020. 
+ 
 I'm in the middle of writing the 3rd lecture on numerical computations in R. Very basic still, but writing it all down still takes a lot of time: currently clocking at 1d 9hrs 14 minutes. One reason is that I am creating an [**Emacs** editor **org-mode**](https://orgmode.org/) document, which contains code chunks, references, slide material, images etc. The Org-mode source file unpacks into HTML and PDF and presentation slides. 
 
 Since I frequently change the source files, I created a couple of [**bash**](https://www.gnu.org/software/bash/) scripts to ease my workflow. Since I haven't used bash in a while, this took me half a day. Just for fun, I am going to add the final script ([zipchk.sh](https://github.com/birkenkrahe/ds101/blob/master/zipchk.sh) and [zipnow.sh](https://github.com/birkenkrahe/ds101/blob/master/zipnow.sh)) to the repo. Linux [**make**](https://www.gnu.org/software/make/) would be another (probably better) way of automating my administrative tasks, or Python.
