@@ -1,1 +1,1 @@
-Introduction to Data Science / Birkenkrahe
+Introduction to Data Science Course Wiki / Birkenkrahe
