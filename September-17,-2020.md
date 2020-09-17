@@ -1,11 +1,12 @@
+
 ## It could work faster&#x2026;(except I couldn't)
 
-I'm in the middle of writing the 3rd lecture on numerical computations
-in R - 20 lectures for [16 sessions](https://github.com/birkenkrahe/ds101/blob/master/description.pdf) are planned. Very basic still, but
-writing it all down still takes a lot of time: currently clocking at
-1d 9hrs 14 minutes. One reason is that I am creating an [\*\*Emacs\*\*
-editor [**Org-mode**](https://orgmode.org/) document, which contains
-code chunks, references, slide material, images etc. The Org-mode
+I'm in the middle of writing the 3rd lecture on numerical
+computations in R - 20 lectures for [16 sessions](https://github.com/birkenkrahe/ds101/blob/master/description.pdf) are planned. Very
+basic still, but writing it all down still takes a lot of time:
+currently clocking at 1d 9hrs 14 minutes. One reason is that I am
+creating an editor [**Org-mode**](https://orgmode.org/) document, which contains code
+chunks, references, slide material, images etc. The Org-mode
 source file unpacks into HTML and PDF and presentation slides.
 
 Since I frequently change the source files, I created a couple of
