@@ -1,8 +1,3 @@
-
-# Table of Contents
-
-
-
 Three weeks later - and I have still not got past the third
 lecture. However, after reviewing the material and the results of
 the entry quiz (24/58 have played so far), I presume that the
@@ -11,14 +6,15 @@ session - 2 at least, with practice sessions and discussing
 weekly exercises. This means that I can source 2 courses with 20
 lectures easy. Something to look forward to!
 
-Spent most of the morning recording entry quiz feedback videos,
-more as a way of warming up to the first lecture than because I
-think it's really necessary. The first 4-5 questions of the quiz
-somewhat overlap with the first lesson. What remains (besides
-birthing additional lectures) is to find nice demos and
-examples. This is a bit of an art, like creating exercises,
-because the demos must not be too easy or too complex. Just
-enough to showcase the potential of R and keep the masses happy!
+Spent most of the morning recording [entry quiz feedback videos](https://moodle.hwr-berlin.de/mod/book/view.php?id=853689)
+(about 15 minutes worth altogether), more as a way of warming up
+to the first lecture than because I think it's really
+necessary. The first 4-5 questions of the quiz somewhat overlap
+with the first lesson. What remains (besides birthing additional
+lectures) is to find nice demos and examples. This is a bit of an
+art, like creating exercises, because the demos must not be too
+easy or too complex. Just enough to showcase the potential of R
+and keep the masses happy!
 
 About those lectures: the next three lectures are concerned with
 data types - vectors, data frames and factors. Data types are not
