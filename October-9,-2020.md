@@ -48,4 +48,4 @@ translated to "storytelling" and "visualization".
 ------
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> I wasn't completely lazy: fixed Moodle up nicely, wrote a
-few initial F.A.Q. articles outlining course specifics, and checked out a couple of other courses.
+few initial F.A.Q. articles outlining course specifics, and checked out a couple of other courses to recommend to participants.
