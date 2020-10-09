@@ -1,6 +1,6 @@
 Three weeks later - and I have still not got past the third
 lecture. However, after reviewing the material and the results of
-the entry quiz (24 of 58 registered participants have played so far), I presume that the
+the [Kahoot! entry quiz](https://create.kahoot.it/v2/share/ds101-entry-quiz/69e5e460-cdf9-45b4-8add-15e4ddc80b5c) (24 of 58 registered participants have played so far), I presume that the
 lectures will probably require more than one short, 90-min
 session - 2 at least, with practice sessions and discussing
 weekly exercises. This means that I can source 2 courses with 20
