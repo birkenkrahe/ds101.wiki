@@ -1,10 +1,10 @@
 Three weeks later - and I have still not got past the third
-lecture. However, after reviewing the material and the results of
-the [Kahoot! entry quiz](https://create.kahoot.it/v2/share/ds101-entry-quiz/69e5e460-cdf9-45b4-8add-15e4ddc80b5c) (24 of 58 registered participants have played so far), I presume that the
-lectures will probably require more than one short, 90-min
-session - 2 at least, with practice sessions and discussing
-weekly exercises. This means that I can source 2 courses with 20
-lectures easy. Something to look forward to!
+lecture<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>. However, after reviewing the material and the results of
+[the entry quiz](https://create.kahoot.it/v2/share/ds101-entry-quiz/69e5e460-cdf9-45b4-8add-15e4ddc80b5c) (24 of 58 registered participants have played so
+far), I presume that the lectures will probably require more than
+one short, 90-min session - 2 at least, with practice sessions
+and discussing weekly exercises. This means that I can source 2
+courses with 20 lectures easy. Something to look forward to!
 
 Spent most of the morning recording [entry quiz feedback videos](https://moodle.hwr-berlin.de/mod/book/view.php?id=853689)
 (about 15 minutes worth altogether), more as a way of warming up
@@ -43,3 +43,9 @@ skills for 'beginner':
 Apart from the (unnecessary) limitation to "organization" data,
 this about covers what we do in this course, with "reporting"
 translated to "storytelling" and "visualization".
+
+
+# Footnotes
+
+<sup><a id="fn.1" href="#fnr.1">1</a></sup> I wasn't completely lazy: fixed Moodle up nicely and wrote a
+few initial F.A.Q. articles outlining course specifics.
