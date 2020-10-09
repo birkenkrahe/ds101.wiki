@@ -45,7 +45,7 @@ this about covers what we do in this course, with "reporting"
 translated to "storytelling" and "visualization".
 
 
-# Footnotes
+------
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> I wasn't completely lazy: fixed Moodle up nicely and wrote a
 few initial F.A.Q. articles outlining course specifics.
