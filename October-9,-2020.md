@@ -42,8 +42,7 @@ skills for 'beginner':
 
 Apart from the (unnecessary) limitation to "organization" data,
 this about covers what we do in this course, with "reporting"
-translated to "storytelling" and "visualization".
-
+translated to "storytelling" and "visualization". Everybody is concerned about the ability of business to do anything useful with big data, which is why the IT industry thinks that "[big data is activating analytics](https://www.itproportal.com/features/how-bigger-data-is-activating-analytics/)" & why we need you now!
 
 ------
 
