@@ -1,8 +1,4 @@
 
-
-
-**It could work faster&#x2026;(except I couldn't)**
-
 I'm in the middle of writing the 3rd lecture on numerical
 computations in R - 20 lectures for [16 sessions](https://github.com/birkenkrahe/ds101/blob/master/description.pdf) are planned. Very
 basic still, but writing it all down still takes a lot of time:
