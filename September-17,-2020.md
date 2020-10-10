@@ -13,7 +13,7 @@ same time.
 Since I frequently change the source files, I created a couple of
 [`bash`](https://www.gnu.org/software/bash/) scripts to ease my workflow. Since I haven't used bash in
 a while, this took me half a day. Just for fun, I am going to add
-the final script [`zipchk.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipchk.sh) and [`zipnow.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipnow.sh) to the repo<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>. Linux
+the final script [`zipchk.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipchk.sh) and [`zipnow.sh`](https://github.com/birkenkrahe/ds101/blob/master/zipnow.sh) to the repo. Linux
 [`make`](https://www.gnu.org/software/make/) would be another (probably better, because of dependency
 management) way of automating my administrative tasks, or perhaps
 [Python](https://automatetheboringstuff.com/) (?).  I need to figure out how to push my local to this
@@ -35,10 +35,3 @@ popular "tidyverse" package have changed, and it may be that I will
 cut the presentation of this very function-heavy package from my
 introductory course. If I do, I would follow Matloff's advice,
 eloquently stated in his 2019 essay [**TidyverseSkeptic**](https://github.com/matloff/TidyverseSkeptic).
-
-***
-
-
-<sup><a id="fn.1" href="#fnr.1">1</a></sup> Update: the uploaded scripts are not current, I have since
-improved them but I leave the original versions here for illustration
-only.
