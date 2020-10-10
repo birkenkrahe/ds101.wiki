@@ -41,8 +41,8 @@ cut the presentation of this very function-heavy package from my
 introductory course. If I do, I would follow Matloff's advice,
 eloquently stated in his 2019 essay [**TidyverseSkeptic**](https://github.com/matloff/TidyverseSkeptic).
 
+***
 
-# Footnotes
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> Update: the uploaded scripts are not current, I have since
 improved them but I leave the original versions here for illustration
