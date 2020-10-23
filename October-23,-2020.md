@@ -27,7 +27,7 @@ using physics. In fact, here's a recent paper that summarizes the
 connection between the two: "[Physicist's Journeys Through the AI
 World](https://arxiv.org/abs/1905.01023)".
 
-The interviewer points out ('7) that data science has a model of
+Interesting: the interviewer points out ('7) that data science has a model of
 the world in mind, like physics, and is more focused on context,
 while machine learning is more defined with respect to a specific
 task or loss function.
