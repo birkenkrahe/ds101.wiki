@@ -54,4 +54,6 @@ doubt it. Personally, I am super happy with [Emacs + ESS](https://moodle.hwr-ber
 though I am not developing code right now, I am developing a
 course and I am using `org-mode` to the max. 
 
+Also: [18 videos already produced](https://media.hwr-berlin.de/search/title/115066/description/115066/tags/115066/type/all/search/basic/categoriesopt/0), and counting!
+
 Over and out - time to relax and regroup over the weekend!
