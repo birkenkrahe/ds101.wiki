@@ -30,7 +30,7 @@ World](https://arxiv.org/abs/1905.01023)".
 Interesting: the interviewer points out ('7) that data science has a model of
 the world in mind, like physics, and is more focused on context,
 while machine learning is more defined with respect to a specific
-task or loss function.
+task or loss function - which confirms my view that it was best to start with data science (and not with ML). Context matters most in business!
 
 **Check-in:** The first two sessions of the course are over and I'm
 quite happy with what we've achieved - especially given that this
