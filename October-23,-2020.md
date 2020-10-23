@@ -7,7 +7,7 @@ really read the articles, that's all you may have time for).
 Aaaanyway: I only looked for new podcasts because my R-ladies,
 Robinson/Nolis ("Building a career in data science") have
 reverted to a biweekly schedule, and I wanted to fill the empty
-air.
+air [in the course schedule](https://moodle.hwr-berlin.de/mod/url/view.php?id=856463).
 
 What I found was great, especially for you and for me: this
 [interview with Ian Scott](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8zNmI0ODQ0L3BvZGNhc3QvcnNz/episode/ODM3YTk0NTgtYTdiYi00YWY3LWI1YmEtODU5ZTM1MWMwZDFj?sa=X&ved=0CAUQkfYCahcKEwjA0K-w98rsAhUAAAAAHQAAAAAQIg) (38 min). For you, because Scott is the
