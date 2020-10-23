@@ -1,5 +1,5 @@
 **What's happening?** Just listened to a new podcast by one of my
-favorite blog sites, towardsdatascience.com. I get them via
+favorite blog sites, [towardsdatascience.com](https://towardsdatascience.com/). I get them via
 Medium (but there must be another way, otherwise you're limited
 to a small number of posts per month&#x2026;on the other hand if you
 really read the articles, that's all you may have time for).
