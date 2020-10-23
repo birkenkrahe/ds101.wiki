@@ -4,8 +4,8 @@ Medium (but there must be another way, otherwise you're limited
 to a small number of posts per month&#x2026;on the other hand if you
 really read the articles, that's all you may have time for).
 
-Aaaanyway: I only looked for new podcasts because my R-ladies,
-Robinson/Nolis ("Building a career in data science") have
+I only looked for new podcasts because the R-ladies,
+Robinson/Nolis ("[Building a career in data science](https://podcast.bestbook.cool/)") have
 reverted to a biweekly schedule, and I wanted to fill the empty
 air [in the course schedule](https://moodle.hwr-berlin.de/mod/url/view.php?id=856463).
 
