@@ -10,8 +10,8 @@ reverted to a biweekly schedule, and I wanted to fill the empty
 air [in the course schedule](https://moodle.hwr-berlin.de/mod/url/view.php?id=856463).
 
 What I found was great, especially for you and for me: this
-[interview with Ian Scott](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8zNmI0ODQ0L3BvZGNhc3QvcnNz/episode/ODM3YTk0NTgtYTdiYi00YWY3LWI1YmEtODU5ZTM1MWMwZDFj?sa=X&ved=0CAUQkfYCahcKEwjA0K-w98rsAhUAAAAAHQAAAAAQIg) (38 min). For you, because Scott is the
-chief data scientist at Deloitte, one of the largest strategy
+[interview with Ian Scott](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8zNmI0ODQ0L3BvZGNhc3QvcnNz/episode/ODM3YTk0NTgtYTdiYi00YWY3LWI1YmEtODU5ZTM1MWMwZDFj?sa=X&ved=0CAUQkfYCahcKEwjA0K-w98rsAhUAAAAAHQAAAAAQIg) (38 min). For you, because [Scott](https://www2.deloitte.com/ca/en/profiles/ian-scott.html) is the
+Chief Data Scientist at Deloitte/[Omnia AI](https://www2.deloitte.com/ca/en/pages/deloitte-analytics/articles/omnia-artificial-intelligence.html), one of the largest strategy
 consulting companies. It's nice to hear what these potential
 employers are doing, right?
 
