@@ -78,7 +78,7 @@ priority and frequency):
 I highly recommend the first four activities to everyone.
 
 
-# Footnotes
+### Footnotes
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> For a while, I had also envisioned that I might use a
 block-based, visual programming language like MIT's [Scratch](https://scratch.mit.edu/) or its
