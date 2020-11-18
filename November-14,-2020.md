@@ -13,7 +13,7 @@ more, the canonical starting point is Andrew NG's free ML course
 at Stanford U., [offered on Coursera](https://www.coursera.org/learn/machine-learning). In the course, Ng uses [GNU
 Octave](https://www.gnu.org/software/octave/index), which is very similar to Matlab (commercial), which is
 quite similar to R (also free, also GNU-licensed). Just in case
-you think that all of this is simpler in Python, [look again](https://medium.com/swlh/gradient-descent-normal-equation-and-the-math-story-3c136cbc941d). 
+you think that all of this is simpler in Python, [look again](https://medium.com/swlh/gradient-descent-normal-equation-and-the-math-story-3c136cbc941d). *Update:* the "end-to-end ML school" just produced a massive [list of ML resources](https://e2eml.school/machine_learning_resources.html).
 
 **Complex numbers?** Lea S. solved my personal puzzle (thanks!),
  the "NaN" result, which is also "[The Math Problem That Broke the
