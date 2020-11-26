@@ -55,9 +55,6 @@ system to learn anything well that's worth learning well.
 
 I believe Scott Adams, whom I know as the creator of the Dilbert
 cartoons, which are much used in business presentations and
-blogs, wrote a whole book on this idea of a system for success,
-called "Win Bigly" or something, I am unsure - perhaps you'd like
-to check it out. And Robert Bolles wrote his "What color is your
-parachute" career advice book (the best and only book on career
+blogs, wrote a whole book on this idea of a system for success, I am unsure about the title but [here's an article on his idea](https://www.inc.com/john-boitnott/dilbert-s-scott-adams-on-why-it-s-better-to-have-a-system-than-a-goal.html). And Robert Bolles wrote his ["What color is your parachute"](https://www.parachutebook.com/) career advice book (the best and only book on career
 that you'll ever need) based on a similar idea.
 
