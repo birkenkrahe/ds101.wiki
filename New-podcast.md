@@ -5,5 +5,5 @@ The podcast has a lot of interesting episodes - including meeting illuminaries a
 What's the connection with "data science"? Well, for one thing, it's not called SCIENCE for no reason, it's not "just" engineering, or analysis, or management of data, but SCIENCE done with, or through, data. The "science" part in "data science" matters more than you might think. One of the important implications is that data science is driven by the same principles and values as science, rather than, for example, only a general interest or fascination with data: the problems and solutions matter! Bias is important, methods and models matter, and so on. 
 
 The other connection is obvious when you look at the podcast: Krauss doesn't just talk about (in episode 09) "[seemingly] impossible observations", but he illustrates his important points with graphs, with data visualization. Arguably, without these, his presentation, which is difficult enough, would not be nearly as effective.
-
+![Krauss Podcast science matters 09](https://1drv.ms/u/s!AhEvK3qWokrvhb1m_-sDFClf-6Q1-g)
 Happy weekend!
