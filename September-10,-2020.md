@@ -1,7 +1,7 @@
 # ABOUT ME AND MY SOURCES
 
 <a id="org90c92eb"></a> It's September 10, 2020, and I'm at the beginning of
-writing the 3rd of 16 lectures for this new course on data
+writing the 3rd of 10 lectures for this new course on data
 science. To design this course, I have had to lean more on the
 writing of other authors than ever before in my teaching career.
 
